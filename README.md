@@ -167,6 +167,7 @@ Agent-agnostic loop runners.
 
 - [MartinLoop](https://github.com/Keesan12/martin-loop) - Control plane for agent loops with budget stops, verifier gates, rollback evidence, and audit records.
 - [antiburn](https://github.com/antiburn/antiburn) - Local desktop app that flags causes of token burn in agent sessions, such as overly deep sessions, broken caching, and unused tools.
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Open-source (Apache-2.0), self-hosted context plane and shared memory MCP server for coding agents, keeping lessons, decisions, documents, and run history linked to an indexed codebase across loop iterations.
 
 ## Vendor Guides
 
