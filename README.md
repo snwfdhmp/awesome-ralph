@@ -139,6 +139,7 @@ Agent-agnostic loop runners.
 - [pi-ralph-wiggum](https://github.com/tmustier/pi-extensions/tree/main/pi-ralph-wiggum) - Pi extension for Ralph loops.
 - [neuralyzer](https://github.com/gintasz/neuralyzer) - Pi tool that lets the agent wipe its own session context and resend the first message, putting loop control inside the agent.
 - [ralph-for-kiro](https://github.com/laithalsaadoon/ralph-for-kiro) - Minimal Ralph CLI for Kiro CLI.
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; stored on your computer by default.
 
 ### Orchestrators and Interfaces
 
